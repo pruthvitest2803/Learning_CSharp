@@ -1,0 +1,14 @@
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\bin\Debug\net10.0\MethodsCreation.exe
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\bin\Debug\net10.0\MethodsCreation.deps.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\bin\Debug\net10.0\MethodsCreation.runtimeconfig.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\bin\Debug\net10.0\MethodsCreation.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\bin\Debug\net10.0\MethodsCreation.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.AssemblyInfoInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.AssemblyInfo.cs
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.csproj.CoreCompileInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\refint\MethodsCreation.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\MethodsCreation.genruntimeconfig.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\MethodsCreation\obj\Debug\net10.0\ref\MethodsCreation.dll

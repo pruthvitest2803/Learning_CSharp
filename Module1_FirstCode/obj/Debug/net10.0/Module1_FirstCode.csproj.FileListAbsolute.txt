@@ -1,0 +1,14 @@
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\bin\Debug\net10.0\Module1_FirstCode.exe
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\bin\Debug\net10.0\Module1_FirstCode.deps.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\bin\Debug\net10.0\Module1_FirstCode.runtimeconfig.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\bin\Debug\net10.0\Module1_FirstCode.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\bin\Debug\net10.0\Module1_FirstCode.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.AssemblyInfoInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.AssemblyInfo.cs
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.csproj.CoreCompileInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\refint\Module1_FirstCode.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\Module1_FirstCode.genruntimeconfig.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module1_FirstCode\obj\Debug\net10.0\ref\Module1_FirstCode.dll

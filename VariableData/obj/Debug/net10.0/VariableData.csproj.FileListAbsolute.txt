@@ -1,0 +1,14 @@
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.AssemblyInfoInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.AssemblyInfo.cs
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.csproj.CoreCompileInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\bin\Debug\net10.0\VariableData.exe
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\bin\Debug\net10.0\VariableData.deps.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\bin\Debug\net10.0\VariableData.runtimeconfig.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\bin\Debug\net10.0\VariableData.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\bin\Debug\net10.0\VariableData.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\refint\VariableData.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\VariableData.genruntimeconfig.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\VariableData\obj\Debug\net10.0\ref\VariableData.dll

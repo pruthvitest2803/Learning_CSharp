@@ -1,0 +1,14 @@
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\bin\Debug\net10.0\ConditionalOperators.exe
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\bin\Debug\net10.0\ConditionalOperators.deps.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\bin\Debug\net10.0\ConditionalOperators.runtimeconfig.json
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\bin\Debug\net10.0\ConditionalOperators.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\bin\Debug\net10.0\ConditionalOperators.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.AssemblyInfoInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.AssemblyInfo.cs
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.csproj.CoreCompileInputs.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\refint\ConditionalOperators.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.pdb
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ConditionalOperators.genruntimeconfig.cache
+C:\Users\Exponent\Vs_code_101\CsharpProjects\ConditionalOperators\CsharpProjects\ConditionalOperators\obj\Debug\net10.0\ref\ConditionalOperators.dll
