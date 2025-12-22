@@ -12,3 +12,4 @@ C:\Users\Exponent\Vs_code_101\CsharpProjects\Challenges\obj\Debug\net10.0\refint
 C:\Users\Exponent\Vs_code_101\CsharpProjects\Challenges\obj\Debug\net10.0\Challenges.pdb
 C:\Users\Exponent\Vs_code_101\CsharpProjects\Challenges\obj\Debug\net10.0\Challenges.genruntimeconfig.cache
 C:\Users\Exponent\Vs_code_101\CsharpProjects\Challenges\obj\Debug\net10.0\ref\Challenges.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Challenges\obj\Debug\net10.0\Challenges.sourcelink.json

@@ -6,7 +6,11 @@
 //Output: Hello, Bob! You have 3 messages in your inbox. The temperature is 34.4 celsius.
 
 //MySolution:
+using System.Data;
 using System.Diagnostics;
+using System.Globalization;
+using System.Linq.Expressions;
+using System.Reflection.Emit;
 using System.Runtime.CompilerServices;
 using System.Text;
 
@@ -329,3 +333,137 @@ switch(product[2])
     break;
 }
 Console.WriteLine($"Product: {size} {color} {type}");
+
+//****Challenge 12: FizzBuzz challenge
+//Output values from 1 to 100, one number per line, inside the code block of an iteration statement.
+//When the current value is divisible by 3, print the term Fizz next to the number.
+//When the current value is divisible by 5, print the term Buzz next to the number.
+//When the current value is divisible by both 3 and 5, print the term FizzBuzz next to the number.
+for (int i=1; i<=100; i++)
+{
+  if (i % 3 == 0 && i % 5 == 0)
+    Console.WriteLine($"{i} - FizzBuzz");
+  else if (i % 3 == 0)
+    Console.WriteLine($"{i} - Fizz");
+  else if (i % 5 == 0)
+    Console.WriteLine($"{i} - Buzz");
+  else
+    Console.WriteLine(i);
+}
+
+//****Challenge 13: write code to implement the game rules
+// You must use either the do-while statement or the while statement as an outer game loop.
+// The hero and the monster start with 10 health points.
+// All attacks are a value between 1 and 10.
+// The hero attacks first.
+// Print the amount of health the monster lost and their remaining health.
+// If the monster's health is greater than 0, it can attack the hero.
+// Print the amount of health the hero lost and their remaining health.
+// Continue this sequence of attacking until either the monster's health or hero's health is zero or less.
+// Print the winner.
+ 
+ int heroPoints = 10;
+ int monsterPoints = 10;
+ Random attack = new Random();
+ do
+ {
+    //Hero attacks
+    int points = attack.Next(1,11);
+    monsterPoints -= points;
+    Console.WriteLine($"Monster was damaged and lost {points} points, Now monster has {monsterPoints} points!");
+
+    //If the monster's health is greater than 0, it can attack the hero.
+    if (monsterPoints <= 0) continue;
+
+    //Monster attacks
+    points = attack.Next(1,11);
+    heroPoints -= points;
+    Console.WriteLine($"Hero was damaged and lost {points} points, Now hero has {heroPoints} points!");
+
+ } while (heroPoints > 0 && monsterPoints > 0);
+
+Console.WriteLine(heroPoints > monsterPoints ? "Hero wins!" : "Monster Wins");
+
+//****Challenge 14: Write code that validates integer input
+//Your solution must use a Console.WriteLine() statement to prompt the user for an integer value between 5 and 10.
+//Your solution must use a Console.ReadLine() statement to obtain input from the user.
+//Your solution must ensure that the input is a valid representation of an integer.
+// If the integer value isn't between 5 and 10, 
+//your code must use a Console.WriteLine() statement to prompt the user for an integer value between 5 and 10.
+// Your solution must ensure that the integer value is between 5 and 10 before exiting the iteration.
+string? readResult;
+string valueEntered = "";
+int numValue = 0;
+bool validNumber = false;
+
+Console.WriteLine("Enter an integer value between 5 and 10");
+
+do
+{
+    readResult = Console.ReadLine();
+    if (readResult != null) 
+    {
+        valueEntered = readResult;
+    }
+
+    validNumber = int.TryParse(valueEntered, out numValue);
+
+    if (validNumber == true)
+    {
+        if (numValue <= 5 || numValue >= 10)
+        {
+            validNumber = false;
+            Console.WriteLine($"You entered {numValue}. Please enter a number between 5 and 10.");
+        }
+    }
+    else 
+    {
+        Console.WriteLine("Sorry, you entered an invalid number, please try again");
+    }
+} while (validNumber == false);
+
+Console.WriteLine($"Your input value ({numValue}) has been accepted.");
+
+//****Challenge 15: 
+// Before the iteration block: 
+// your solution must use a Console.WriteLine() statement to prompt the user for one of three role names: Administrator, Manager, or User.
+// Inside the iteration block:
+// Your solution must use a Console.ReadLine() statement to obtain input from the user.
+// Your solution must ensure that the value entered matches one of the three role options.
+// Your solution should use the Trim() method on the input value to ignore leading and trailing space characters.
+// Your solution should use the ToLower() method on the input value to ignore case.
+// If the value entered isn't a match for one of the role options, your code must use a Console.WriteLine() statement to prompt the user for a valid entry.
+string? readValue;
+bool validInput = false;
+string acceptValue = "";
+string conValue;
+do
+{
+  Console.WriteLine("Please enter your role: 'Administrator', 'User', 'Manager'");
+  readValue = Console.ReadLine();
+  if (readValue != null)
+  {
+    acceptValue = readValue;
+  }
+  conValue = acceptValue.Trim().ToLower();
+  if (conValue.Contains("administrator") || conValue.Contains("user") || conValue.Contains("manager"))
+  {
+    validInput = true;
+  }
+  else
+  {
+    validInput = false;
+    Console.WriteLine("You have entered a wrong input. Please enter again!");
+  }
+}while(validInput == false);
+Console.WriteLine($"Entered  value {conValue} is accepted");
+
+//****Challenge 16:
+string[] myStrings = new string[2] { "I like pizza. I like roast chicken. I like salad", "I like all three of the menu choices" };
+// Your solution must declare an integer variable named periodLocation that can be used to hold the location of the period character within a string.
+int periodLocation;
+// Your solution must include an outer foreach or for loop that can be used to process each string element in the array. The string variable that you'll process inside the loops should be named myString.
+for (i = 0; i < myStrings.Length; i++ )
+{
+  
+}

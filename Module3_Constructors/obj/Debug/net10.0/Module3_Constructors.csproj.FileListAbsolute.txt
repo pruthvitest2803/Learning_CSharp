@@ -12,3 +12,4 @@ C:\Users\Exponent\Vs_code_101\CsharpProjects\Module3_Constructors\obj\Debug\net1
 C:\Users\Exponent\Vs_code_101\CsharpProjects\Module3_Constructors\obj\Debug\net10.0\Module3_Constructors.pdb
 C:\Users\Exponent\Vs_code_101\CsharpProjects\Module3_Constructors\obj\Debug\net10.0\Module3_Constructors.genruntimeconfig.cache
 C:\Users\Exponent\Vs_code_101\CsharpProjects\Module3_Constructors\obj\Debug\net10.0\ref\Module3_Constructors.dll
+C:\Users\Exponent\Vs_code_101\CsharpProjects\Module3_Constructors\obj\Debug\net10.0\Module3_Constructors.sourcelink.json
