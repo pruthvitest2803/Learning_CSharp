@@ -1,0 +1,15 @@
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\bin\Debug\net10.0\Module5_Methods_Creation.exe
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\bin\Debug\net10.0\Module5_Methods_Creation.deps.json
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\bin\Debug\net10.0\Module5_Methods_Creation.runtimeconfig.json
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\bin\Debug\net10.0\Module5_Methods_Creation.dll
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\bin\Debug\net10.0\Module5_Methods_Creation.pdb
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.AssemblyInfoInputs.cache
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.AssemblyInfo.cs
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.csproj.CoreCompileInputs.cache
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.sourcelink.json
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.dll
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\refint\Module5_Methods_Creation.dll
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.pdb
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\Module5_Methods_Creation.genruntimeconfig.cache
+D:\Miscallaneous\Learn\Learning_CSharp\Module5_Methods_Creation\obj\Debug\net10.0\ref\Module5_Methods_Creation.dll

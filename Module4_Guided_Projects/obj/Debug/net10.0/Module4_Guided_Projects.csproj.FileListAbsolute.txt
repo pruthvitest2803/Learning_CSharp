@@ -1,0 +1,15 @@
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\bin\Debug\net10.0\Module4_Guided_Projects.exe
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\bin\Debug\net10.0\Module4_Guided_Projects.deps.json
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\bin\Debug\net10.0\Module4_Guided_Projects.runtimeconfig.json
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\bin\Debug\net10.0\Module4_Guided_Projects.dll
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\bin\Debug\net10.0\Module4_Guided_Projects.pdb
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.AssemblyInfoInputs.cache
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.AssemblyInfo.cs
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.csproj.CoreCompileInputs.cache
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.sourcelink.json
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.dll
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\refint\Module4_Guided_Projects.dll
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.pdb
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\Module4_Guided_Projects.genruntimeconfig.cache
+D:\Miscallaneous\Learn\Learning_CSharp\Module4_Guided_Projects\obj\Debug\net10.0\ref\Module4_Guided_Projects.dll
